@@ -50,7 +50,6 @@
 
 - 🥉 **WorldSkills Kazakhstan 2026**: 3rd place, 3D game art
 - 🥇 **WorldSkills Jambyl 2026**: 1st place, 3D game art
-- 🥇 **Freedom Broker** investment competition: 1st place
 - 🏁 **Decentrathon 5.0**: finalist (AI inDrive track)
 - 🚀 **GovTech Camp 2026**: semifinalist with Zerde109, presented at Digital Bridge in Astana
 - 📚 **Head of ReadX Club** (since Sep 2025): Book Camp in Taraz, speaker series, 30-day ReadX Marathon; the club won "Club of the Year"
