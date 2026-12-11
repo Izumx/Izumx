@@ -7,7 +7,7 @@
 **AI/ML Engineer** from Kazakhstan, third-year IT student at Jambyl Innovation High College. I fine-tune, distill and quantize language models on consumer GPUs, and build ML products around them: explainable scoring, geospatial analysis and LLM-powered learning tools.
 
 🔭 **Now:** looking for a **remote AI/ML internship** (Python, PyTorch, LLM fine-tuning, MLOps)<br>
-🧪 **Lately:** QLoRA fine-tunes of Qwen, distillation 27B → 9B, GGUF releases on Hugging Face<br>
+🧪 **Lately:** [Cipher-9B](https://huggingface.co/Izumx/Cipher-9B), an agentic cybersecurity model (SFT → RFT → DPO); QLoRA fine-tunes of Qwen and GGUF releases on Hugging Face<br>
 🏆 **Recently:** 3rd place at WorldSkills Kazakhstan 2026 (3D game art)
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats-dark.svg" width="100%" alt="9B models fine-tuned with QLoRA. 270 Hugging Face downloads last month. 3rd place at WorldSkills Kazakhstan 2026. 100+ participants in the ReadX Marathon." /></picture>
@@ -15,6 +15,8 @@
 <br>
 
 ### <picture><source media="(prefers-color-scheme: light)" srcset="assets/icon-jelly-light.svg"><img src="assets/icon-jelly-dark.svg" width="24" alt="" align="top" /></picture> &nbsp;Featured work
+
+<a href="https://github.com/Izumx/Cipher"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-cipher-light.svg"><img src="assets/project-cipher-dark.svg" width="100%" alt="Cipher-9B: agentic 9B cybersecurity model, from 11% to 78% on long-horizon agent tasks. QLoRA SFT, RFT and DPO, tool calling, GGUF. Open repository." /></picture></a>
 
 <a href="https://github.com/Izumx/IzumxAI"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-izumxai-light.svg"><img src="assets/project-izumxai-dark.svg" width="100%" alt="IzumxAI: local LLMs fine-tuned with QLoRA and distilled from 27B to 9B. PyTorch, PEFT, llama.cpp, Ollama, Hugging Face. Open repository." /></picture></a>
 
@@ -24,7 +26,7 @@
 
 <a href="https://github.com/Izumx/ZerKoz"><picture><source media="(prefers-color-scheme: light)" srcset="assets/project-zherkoz-light.svg"><img src="assets/project-zherkoz-dark.svg" width="100%" alt="ZherKoz: satellite land monitoring for Zhambyl region with NDVI from Sentinel-2. FastAPI, PostgreSQL, React, aiogram. Open repository." /></picture></a>
 
-<sub>IzumxAI results come from my own small benchmarks, not independent evaluations. Details and caveats are in the repository README.</sub>
+<sub>Cipher and IzumxAI results come from my own small benchmarks, not independent evaluations. Details and caveats are in each repository README.</sub>
 
 **More:** [EDULAB 3D](https://github.com/Izumx/EDULAB-3D) (hand-tracked school science labs, MediaPipe + Three.js) · [OylaTap](https://github.com/Izumx/OylaTap) (educational short videos) · [SENIM](https://github.com/Izumx/senim) (anonymous student support platform, [live](https://senim-kz.vercel.app)) · [ReadX](https://readx.kz) (web app for the college book club)
 

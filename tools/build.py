@@ -439,14 +439,24 @@ def glyph(kind, p):
                 f'stroke-dasharray="2 3" transform="rotate(-20)"/>'
                 f'<g transform="rotate(-20)"><rect x="-4.5" y="-2.5" width="9" height="5" rx="1.2" fill="{g2}">'
                 f'<animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#sat"/></animateMotion></rect></g>')
+    if kind == "terminal":  # an agent typing tool calls into a shell
+        return (f'<rect x="-18" y="-14" width="36" height="28" rx="4" fill="{g1}" fill-opacity="0.08" stroke="{g1}" '
+                f'stroke-width="1.4"/><path d="M-18 -8 H18" stroke="{g1}" stroke-opacity="0.5"/>'
+                + "".join(f'<circle cx="{x}" cy="-11" r="1.1" fill="{g2}"/>' for x in (-14, -10.5, -7))
+                + f'<path d="M-13 -3 L-9 0.5 L-13 4" fill="none" stroke="{g2}" stroke-width="1.6" stroke-linecap="round" '
+                f'stroke-linejoin="round"/>'
+                f'<g transform="translate(-6 0.5)"><rect y="-1" width="17" height="2" rx="1" fill="{g1}" class="type"/></g>'
+                f'<rect x="-6" y="7" width="5" height="2" rx="1" fill="{g1}" class="cur"/>')
     raise ValueError(kind)
 
 
 PROJECTS = [
+    ("cipher", "Cipher-9B", "Agentic 9B cybersecurity model: 11% → 78% on long-horizon agent tasks",
+     "QLoRA · SFT → RFT → DPO · tool calling · GGUF", "terminal", 150),
     ("izumxai", "IzumxAI", "Local LLMs: QLoRA fine-tunes of Qwen, distilled 27B → 9B, GGUF releases",
-     "PyTorch · PEFT · llama.cpp · Ollama · Hugging Face", "nn", 200),
+     "PyTorch · PEFT · llama.cpp · Ollama · Hugging Face", "nn", 300),
     ("tazatender", "TazaTender", "Explainable risk scoring for public-procurement audits",
-     "CatBoost · SHAP · MLflow · DVC · FastAPI", "shield", 400),
+     "CatBoost · SHAP · MLflow · DVC · FastAPI", "shield", 450),
     ("ielts", "IELTS NewsSync", "Bilingual IELTS reading with AI tutoring, quizzes and spaced repetition",
      "Next.js · TypeScript · Supabase · LLM APIs", "book", 600),
     ("zherkoz", "ZherKoz", "Satellite land monitoring for Zhambyl region, NDVI from Sentinel-2",
@@ -464,7 +474,10 @@ def project(theme, idx):
                  ".draw { stroke-dasharray: 22; animation: draw 3.5s ease-in-out infinite; }"
                  "@keyframes draw { 0% { stroke-dashoffset: 22; } 40%, 80% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -22; } }"
                  ".page { animation: page 4s ease-in-out infinite; }"
-                 "@keyframes page { 0%, 30% { transform: scaleX(1); } 50%, 80% { transform: scaleX(-1); } 100% { transform: scaleX(1); } }")
+                 "@keyframes page { 0%, 30% { transform: scaleX(1); } 50%, 80% { transform: scaleX(-1); } 100% { transform: scaleX(1); } }"
+                 ".type { animation: type 3s steps(6) infinite; }"
+                 "@keyframes type { 0% { transform: scaleX(0); } 70%, 100% { transform: scaleX(1); } }"
+                 ".cur { animation: cur 1s steps(1) infinite; } @keyframes cur { 50% { opacity: 0; } }")
     c.rays([650, 760] if idx < 2 else [])
     c.plankton(0.9)
     c.twinkles(4 + idx * 3, 560, 870)
