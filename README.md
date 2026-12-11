@@ -10,7 +10,7 @@
 🧪 **Lately:** [Cipher-9B](https://huggingface.co/Izumx/Cipher-9B), an agentic cybersecurity model (SFT → RFT → DPO); QLoRA fine-tunes of Qwen and GGUF releases on Hugging Face<br>
 🏆 **Recently:** 3rd place at WorldSkills Kazakhstan 2026 (3D game art)
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats-dark.svg" width="100%" alt="9B models fine-tuned with QLoRA. 590+ Hugging Face downloads last month. 3rd place at WorldSkills Kazakhstan 2026. 100+ participants in the ReadX Marathon." /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats-dark.svg" width="100%" alt="9B models fine-tuned with QLoRA. 1000+ Hugging Face downloads last month. 3rd place at WorldSkills Kazakhstan 2026. 100+ participants in the ReadX Marathon." /></picture>
 
 <br>
 

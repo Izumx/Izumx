@@ -385,13 +385,13 @@ def hero(theme):
 
 
 def stats(theme):
-    c = Card("stats", 150, 60, "9B models fine-tuned with QLoRA. 590+ Hugging Face downloads last month. "
+    c = Card("stats", 150, 60, "9B models fine-tuned with QLoRA. 1000+ Hugging Face downloads last month. "
              "3rd place at WorldSkills Kazakhstan 2026. 100+ participants in the ReadX Marathon.", theme, seed=11)
     p = c.p
     c.rays([120, 330, 560, 760])
     c.plankton(0.8)
     c.bubbles(6, 20, 860, 1, 2.6)
-    items = [("9B", "fine-tuned with QLoRA", "g1"), ("590+", "HF downloads / month", "g2"),
+    items = [("9B", "fine-tuned with QLoRA", "g1"), ("1000+", "HF downloads / month", "g2"),
              ("3rd", "WorldSkills KZ 2026", "g1"), ("100+", "ReadX Marathon readers", "g2")]
     for i, (num, label, col) in enumerate(items):
         cx = 110 + i * 220
